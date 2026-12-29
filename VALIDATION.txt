@@ -1,0 +1,4 @@
+Checked: 4328 native production-rule assertions (g++ C++17 -Wall -Wextra -Werror); Python tool behavior tests; explicit rotation keywords; no Python level loading/generation; source delimiter checks; project module/target/config structure; ZIP CRC.
+Not checked: UnrealHeaderTool/MSVC compile, real UMG layout, editor reflection, scene collision/navigation, Windows copy/build scripts, Quest hardware or Android cook.
+Map assets were not available here. City geometry is supplied by copying the user's existing Content into this independent project with original paths preserved.
+Baseline: uploaded filegptwanted.zip (v3 family with first-person/C4458 fixes), original Wira_Gameplay_v3 rules and interfaces; explicit block hand feedback layer retained, strict v4 attack gating omitted.

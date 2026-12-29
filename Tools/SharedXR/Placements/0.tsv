@@ -1,0 +1,7 @@
+WiraPlacement.0.0.Training.Patrol.Inspect.None.-1	EvidenceMarker	1475.00000	-23.00000	191.00000	90.00000
+WiraPlacement.0.0.Training.Patrol.Inspect.None.-1	RestorationTarget	1475.00000	8.00000	231.00000	0.00000
+WiraPlacement.0.1.Training.Uplink.Training_01.LINK.1	EvidenceMarker	1055.00000	-23.00000	191.00000	90.00000
+WiraPlacement.0.1.Training.Uplink.Training_01.LINK.1	GatewayMarker	1320.00000	245.00000	68.00000	0.00000
+WiraPlacement.0.1.Training.Uplink.Training_01.LINK.1	ReturnMarker	1030.00000	221.00000	69.00000	0.00000
+WiraPlacement.0.1.Training.Uplink.Training_01.LINK.1	RewardMarker	-615.00000	565.00000	141.00000	0.00000
+WiraPlacement.0.1.Training.Uplink.Training_01.LINK.1	RestorationTarget	1055.00000	8.00000	231.00000	0.00000

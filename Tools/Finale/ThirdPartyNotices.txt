@@ -1,0 +1,13 @@
+Wira - third-party asset notice
+
+2017 SUZUKI GSX-R 600 by dragos12_
+Original model on Sketchfab
+https://sketchfab.com/3d-models/2017-suzuki-gsx-r-600-213987aa811240328b97b125e35e22a2
+
+This model is licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Changes for Wira include mesh reduction, stand removal, texture conversion,
+reworked materials, orientation and scale adjustments, separate wheel
+assemblies and runtime wheel animation. No endorsement is implied.
+
+The above license applies to the motorcycle model only.

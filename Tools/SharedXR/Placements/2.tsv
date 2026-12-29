@@ -1,0 +1,15 @@
+WiraPlacement.2.0.Haze.Air.L02_01.PUMP.3	EvidenceMarker	-1475.00000	1340.00000	143.00000	0.00000
+WiraPlacement.2.0.Haze.Air.L02_01.PUMP.3	GatewayMarker	-560.00000	1320.00000	0.00000	0.00000
+WiraPlacement.2.0.Haze.Air.L02_01.PUMP.3	ReturnMarker	-810.00000	1310.00000	0.00000	0.00000
+WiraPlacement.2.0.Haze.Air.L02_01.PUMP.3	RewardMarker	-785.00000	1490.00000	65.00000	0.00000
+WiraPlacement.2.0.Haze.Air.L02_01.PUMP.3	RestorationTarget	-870.00000	1190.00000	335.00000	0.00000
+WiraPlacement.2.1.Haze.Cable.L02_02.GRID.4	EvidenceMarker	-1912.00000	2620.00000	148.00000	0.00000
+WiraPlacement.2.1.Haze.Cable.L02_02.GRID.4	GatewayMarker	-1510.00000	2160.00000	0.00000	0.00000
+WiraPlacement.2.1.Haze.Cable.L02_02.GRID.4	ReturnMarker	-1510.00000	1890.00000	0.00000	0.00000
+WiraPlacement.2.1.Haze.Cable.L02_02.GRID.4	RewardMarker	-1530.00000	2410.00000	65.00000	0.00000
+WiraPlacement.2.1.Haze.Cable.L02_02.GRID.4	RestorationTarget	-1560.00000	2120.00000	365.00000	0.00000
+WiraPlacement.2.2.Haze.Cargo.L02_03.DOCK.5	EvidenceMarker	-713.00000	3302.00000	136.00000	-90.00000
+WiraPlacement.2.2.Haze.Cargo.L02_03.DOCK.5	GatewayMarker	-300.00000	3050.00000	0.00000	0.00000
+WiraPlacement.2.2.Haze.Cargo.L02_03.DOCK.5	ReturnMarker	-585.00000	3060.00000	0.00000	0.00000
+WiraPlacement.2.2.Haze.Cargo.L02_03.DOCK.5	RewardMarker	-825.00000	3070.00000	65.00000	0.00000
+WiraPlacement.2.2.Haze.Cargo.L02_03.DOCK.5	RestorationTarget	-450.00000	3170.00000	395.00000	0.00000
